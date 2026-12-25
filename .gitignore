@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Kişisel ses kayıtları ve oturumlar (yalnızca yerelde saklanır)
+*.wav
+oturumlar/
+kalibrasyon.json
+etiketler.txt
+adaptif_grafik.png
+*.csv
+
+# Veri seti (SEP-28k bu depoda paylaşılmaz)
+data/

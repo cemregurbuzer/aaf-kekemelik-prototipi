@@ -1,0 +1,8 @@
+numpy
+scipy
+librosa
+scikit-learn
+imbalanced-learn
+sounddevice
+customtkinter
+matplotlib
